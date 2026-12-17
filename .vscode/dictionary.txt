@@ -4,6 +4,7 @@ advapi
 appdir
 appimage
 appl
+archs
 autobuild
 autoinstall
 automoc
