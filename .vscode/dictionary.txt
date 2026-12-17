@@ -94,6 +94,7 @@ libera
 libqwayland
 libsonnet
 linuxdeploy
+lipo
 mainpage
 mandir
 mapfile

@@ -102,10 +102,8 @@ jobs:
         name: 'Verify every expected build asset is attached'
         run: |
           required=(
-            'browserchooser-*-Darwin-arm64-Release.dmg'
-            'browserchooser-*-Darwin-arm64-Release.zip'
-            'browserchooser-*-Darwin-x86_64-Release.dmg'
-            'browserchooser-*-Darwin-x86_64-Release.zip'
+            'browserchooser-*-Darwin-universal-Release.dmg'
+            'browserchooser-*-Darwin-universal-Release.zip'
             'browserchooser-*-win64-Release.exe'
             'browserchooser-*-win64-Release.zip'
             'browserchooser-*-winarm64-Release.exe'
